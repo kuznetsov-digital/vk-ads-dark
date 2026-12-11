@@ -1,0 +1,673 @@
+/* ==UserStyle==
+@name           VK Ads Dark (VK Реклама)
+@namespace      github.com/kuznetsov-digital/vk-ads-dark
+@homepageURL    https://github.com/kuznetsov-digital/vk-ads-dark
+@supportURL     https://github.com/kuznetsov-digital/vk-ads-dark/issues
+@updateURL      https://raw.githubusercontent.com/kuznetsov-digital/vk-ads-dark/main/vk-ads-dark.user.css
+@version        1.0.0
+@description    Тёмная тема для рекламного кабинета VK Реклама (ads.vk.ru, ads.vk.com) на официальных токенах VKUI Dark. Dark theme for VK Ads cabinet.
+@author         kuznetsov-digital
+@license        MIT
+==/UserStyle== */
+
+@-moz-document domain("ads.vk.ru"), domain("ads.vk.com") {
+  :root,
+  html,
+  body,
+  .vkui,
+  .vkui--vkBase--light,
+  .vkui--vkCom--light,
+  [class*="vkui--"][class*="--light"] {
+    color-scheme: dark !important;
+    --vkui--elevation1: 0px 0px 2px 0px rgba(0, 0, 0, 0.10), 0px 2px 2px 0px rgba(0, 0, 0, 0.20) !important;
+    --vkui--elevation1_invert_y: 0px 0px 2px 0px rgba(0, 0, 0, 0.10), 0px -2px 2px 0px rgba(0, 0, 0, 0.20) !important;
+    --vkui--elevation2: 0px 4px 8px 0px rgba(0, 0, 0, 0.15), 0px 0px 4px 0px rgba(0, 0, 0, 0.20) !important;
+    --vkui--elevation3: 0px 0px 2px 0px rgba(0, 0, 0, 0.30), 0px 4px 16px 0px rgba(0, 0, 0, 0.30) !important;
+    --vkui--elevation4: 0px 0px 8px 0px rgba(0, 0, 0, 0.10), 0px 16px 16px 0px rgba(0, 0, 0, 0.20) !important;
+    --vkui--color_background_accent: #529ef4 !important;
+    --vkui--color_background_accent--hover: #59A2F4 !important;
+    --vkui--color_background_accent--active: #60A6F5 !important;
+    --vkui--color_background_accent_themed: #2d81e0 !important;
+    --vkui--color_background_accent_themed--hover: #3a8ce8 !important;
+    --vkui--color_background_accent_themed--active: #2573cc !important;
+    --vkui--color_background_accent_themed_alpha: rgba(255, 255, 255, 0.2) !important;
+    --vkui--color_background_accent_themed_alpha--hover: rgba(255, 255, 255, 0.24) !important;
+    --vkui--color_background_accent_themed_alpha--active: rgba(255, 255, 255, 0.28) !important;
+    --vkui--color_background_accent_tint: #5a9eff !important;
+    --vkui--color_background_accent_tint--hover: #61A2FF !important;
+    --vkui--color_background_accent_tint--active: #67A6FF !important;
+    --vkui--color_background_accent_alternative: #529EF4 !important;
+    --vkui--color_background_accent_alternative--hover: #59A2F4 !important;
+    --vkui--color_background_accent_alternative--active: #60A6F5 !important;
+    --vkui--color_background: #0a0a0a !important;
+    --vkui--color_background--hover: #141414 !important;
+    --vkui--color_background--active: #1E1E1E !important;
+    --vkui--color_background_content: #19191a !important;
+    --vkui--color_background_content--hover: #222223 !important;
+    --vkui--color_background_content--active: #2B2B2C !important;
+    --vkui--color_background_content_alpha: rgba(25, 25, 26, 0.8) !important;
+    --vkui--color_background_content_alpha--hover: rgba(25, 25, 26, 0.84) !important;
+    --vkui--color_background_content_alpha--active: rgba(25, 25, 26, 0.88) !important;
+    --vkui--color_background_content_inverse: #FFFFFF !important;
+    --vkui--color_background_content_inverse--hover: #EBEDF0 !important;
+    --vkui--color_background_content_inverse--active: #D7D8DB !important;
+    --vkui--color_background_secondary: #232324 !important;
+    --vkui--color_background_secondary--hover: #2C2C2D !important;
+    --vkui--color_background_secondary--active: #353536 !important;
+    --vkui--color_background_secondary_alpha: rgba(255, 255, 255, 0.10) !important;
+    --vkui--color_background_secondary_alpha--hover: rgba(255, 255, 255, 0.14) !important;
+    --vkui--color_background_secondary_alpha--active: rgba(255, 255, 255, 0.18) !important;
+    --vkui--color_background_tertiary: #202021 !important;
+    --vkui--color_background_tertiary--hover: #29292A !important;
+    --vkui--color_background_tertiary--active: #323233 !important;
+    --vkui--color_background_tertiary_alpha: rgba(255, 255, 255, 0.03) !important;
+    --vkui--color_background_tertiary_alpha--hover: rgba(255, 255, 255, 0.07) !important;
+    --vkui--color_background_tertiary_alpha--active: rgba(255, 255, 255, 0.11) !important;
+    --vkui--color_background_contrast: #FFFFFF !important;
+    --vkui--color_background_contrast--hover: #EBEDF0 !important;
+    --vkui--color_background_contrast--active: #D7D8DB !important;
+    --vkui--color_background_contrast_secondary_alpha: rgba(255, 255, 255, 0.2) !important;
+    --vkui--color_background_contrast_secondary_alpha--hover: rgba(255, 255, 255, 0.24) !important;
+    --vkui--color_background_contrast_secondary_alpha--active: rgba(255, 255, 255, 0.28) !important;
+    --vkui--color_background_contrast_inverse: #2c2d2e !important;
+    --vkui--color_background_contrast_inverse--hover: #343536 !important;
+    --vkui--color_background_contrast_inverse--active: #3D3E3F !important;
+    --vkui--color_background_contrast_themed: #2C2D2E !important;
+    --vkui--color_background_contrast_themed--hover: #343536 !important;
+    --vkui--color_background_contrast_themed--active: #3D3E3F !important;
+    --vkui--color_background_modal: #1C1D1E !important;
+    --vkui--color_background_modal--hover: #252627 !important;
+    --vkui--color_background_modal--active: #2E2F30 !important;
+    --vkui--color_background_modal_inverse: #FFFFFF !important;
+    --vkui--color_background_modal_inverse--hover: #EBEDF0 !important;
+    --vkui--color_background_modal_inverse--active: #D7D8DB !important;
+    --vkui--color_background_positive: #4bb34b !important;
+    --vkui--color_background_positive--hover: #52B652 !important;
+    --vkui--color_background_positive--active: #59B959 !important;
+    --vkui--color_background_positive_tint: #2E3E2B !important;
+    --vkui--color_background_positive_tint--hover: #364633 !important;
+    --vkui--color_background_positive_tint--active: #3F4D3C !important;
+    --vkui--color_background_warning: #473315 !important;
+    --vkui--color_background_warning--hover: #4E3B1E !important;
+    --vkui--color_background_warning--active: #564328 !important;
+    --vkui--color_background_negative: #ff5c5c !important;
+    --vkui--color_background_negative--hover: #FF6363 !important;
+    --vkui--color_background_negative--active: #FF6969 !important;
+    --vkui--color_background_negative_tint: #522E2E !important;
+    --vkui--color_background_negative_tint--hover: #593636 !important;
+    --vkui--color_background_negative_tint--active: #603F3F !important;
+    --vkui--color_background_info_tint: #1C3954 !important;
+    --vkui--color_background_info_tint--hover: #25415B !important;
+    --vkui--color_background_info_tint--active: #2E4962 !important;
+    --vkui--color_field_background: #232324 !important;
+    --vkui--color_field_background--hover: #2C2C2D !important;
+    --vkui--color_field_background--active: #353536 !important;
+    --vkui--color_header_background: #19191a !important;
+    --vkui--color_header_background--hover: #222223 !important;
+    --vkui--color_header_background--active: #2B2B2C !important;
+    --vkui--color_text_accent: #529ef4 !important;
+    --vkui--color_text_accent--hover: #59A2F4 !important;
+    --vkui--color_text_accent--active: #60A6F5 !important;
+    --vkui--color_text_accent_themed: #FFFFFF !important;
+    --vkui--color_text_accent_themed--hover: #EBEDF0 !important;
+    --vkui--color_text_accent_themed--active: #D7D8DB !important;
+    --vkui--color_text_primary: #e1e3e6 !important;
+    --vkui--color_text_primary--hover: #E2E4E7 !important;
+    --vkui--color_text_primary--active: #E3E5E8 !important;
+    --vkui--color_text_primary_alpha: rgba(249, 252, 255, 0.72) !important;
+    --vkui--color_text_primary_alpha--hover: rgba(249, 252, 255, 0.76) !important;
+    --vkui--color_text_primary_alpha--active: rgba(249, 252, 255, 0.8) !important;
+    --vkui--color_text_primary_invariably: #000000 !important;
+    --vkui--color_text_primary_invariably--hover: #0A0A0A !important;
+    --vkui--color_text_primary_invariably--active: #141414 !important;
+    --vkui--color_text_secondary: #9a9da3 !important;
+    --vkui--color_text_secondary--hover: #7B7D7F !important;
+    --vkui--color_text_secondary--active: #818385 !important;
+    --vkui--color_text_secondary_alpha: rgba(247, 251, 255, 0.42) !important;
+    --vkui--color_text_secondary_alpha--hover: rgba(247, 251, 255, 0.46) !important;
+    --vkui--color_text_secondary_alpha--active: rgba(247, 251, 255, 0.5) !important;
+    --vkui--color_text_subhead: #969a9f !important;
+    --vkui--color_text_subhead--hover: #9A9EA3 !important;
+    --vkui--color_text_subhead--active: #9EA2A7 !important;
+    --vkui--color_text_tertiary: #82868e !important;
+    --vkui--color_text_tertiary--hover: #636567 !important;
+    --vkui--color_text_tertiary--active: #6A6C6E !important;
+    --vkui--color_text_contrast: #FFFFFF !important;
+    --vkui--color_text_contrast--hover: #EBEDF0 !important;
+    --vkui--color_text_contrast--active: #D7D8DB !important;
+    --vkui--color_text_contrast_themed: #FFFFFF !important;
+    --vkui--color_text_contrast_themed--hover: #F2F3F5 !important;
+    --vkui--color_text_contrast_themed--active: #E1E3E6 !important;
+    --vkui--color_text_positive: #4bb34b !important;
+    --vkui--color_text_positive--hover: #52B652 !important;
+    --vkui--color_text_positive--active: #59B959 !important;
+    --vkui--color_text_negative: #ff5c5c !important;
+    --vkui--color_text_negative--hover: #FF6363 !important;
+    --vkui--color_text_negative--active: #FF6969 !important;
+    --vkui--color_text_link: #529ef4 !important;
+    --vkui--color_text_link--hover: #59A2F4 !important;
+    --vkui--color_text_link--active: #60A6F5 !important;
+    --vkui--color_text_link_themed: #FFFFFF !important;
+    --vkui--color_text_link_themed--hover: #EBEDF0 !important;
+    --vkui--color_text_link_themed--active: #D7D8DB !important;
+    --vkui--color_text_link_tint: #71aaeb !important;
+    --vkui--color_text_link_tint--hover: #77ADEC !important;
+    --vkui--color_text_link_tint--active: #7CB1ED !important;
+    --vkui--color_text_link_visited: #4986cc !important;
+    --vkui--color_text_link_visited--hover: #508BCE !important;
+    --vkui--color_text_link_visited--active: #5890D0 !important;
+    --vkui--color_text_muted: #e1e3e6 !important;
+    --vkui--color_text_muted--hover: #E2E4E7 !important;
+    --vkui--color_text_muted--active: #E3E5E8 !important;
+    --vkui--color_link_contrast: #FFFFFF !important;
+    --vkui--color_link_contrast--hover: #EBEDF0 !important;
+    --vkui--color_link_contrast--active: #D7D8DB !important;
+    --vkui--color_icon_accent: #529ef4 !important;
+    --vkui--color_icon_accent--hover: #59A2F4 !important;
+    --vkui--color_icon_accent--active: #60A6F5 !important;
+    --vkui--color_icon_accent_themed: #FFFFFF !important;
+    --vkui--color_icon_accent_themed--hover: #EBEDF0 !important;
+    --vkui--color_icon_accent_themed--active: #D7D8DB !important;
+    --vkui--color_icon_primary: #e1e3e6 !important;
+    --vkui--color_icon_primary--hover: #E2E4E7 !important;
+    --vkui--color_icon_primary--active: #E3E5E8 !important;
+    --vkui--color_icon_primary_invariably: #2c2d2e !important;
+    --vkui--color_icon_primary_invariably--hover: #343536 !important;
+    --vkui--color_icon_primary_invariably--active: #3D3E3F !important;
+    --vkui--color_icon_medium: #b0b1b6 !important;
+    --vkui--color_icon_medium--hover: #B3B4B9 !important;
+    --vkui--color_icon_medium--active: #B6B7BC !important;
+    --vkui--color_icon_medium_alpha: rgba(241, 247, 255, 0.66) !important;
+    --vkui--color_icon_medium_alpha--hover: rgba(241, 247, 255, 0.7000000000000001) !important;
+    --vkui--color_icon_medium_alpha--active: rgba(241, 247, 255, 0.74) !important;
+    --vkui--color_icon_secondary: #76787a !important;
+    --vkui--color_icon_secondary--hover: #7B7D7F !important;
+    --vkui--color_icon_secondary--active: #818385 !important;
+    --vkui--color_icon_secondary_alpha: rgba(241, 247, 255, 0.43) !important;
+    --vkui--color_icon_secondary_alpha--hover: rgba(241, 247, 255, 0.47000000000000003) !important;
+    --vkui--color_icon_secondary_alpha--active: rgba(241, 247, 255, 0.51) !important;
+    --vkui--color_icon_tertiary: #5d5f61 !important;
+    --vkui--color_icon_tertiary--hover: #636567 !important;
+    --vkui--color_icon_tertiary--active: #6A6C6E !important;
+    --vkui--color_icon_tertiary_alpha: rgba(255, 255, 255, 0.30) !important;
+    --vkui--color_icon_tertiary_alpha--hover: rgba(255, 255, 255, 0.34) !important;
+    --vkui--color_icon_tertiary_alpha--active: rgba(255, 255, 255, 0.38) !important;
+    --vkui--color_icon_contrast: #FFFFFF !important;
+    --vkui--color_icon_contrast--hover: #EBEDF0 !important;
+    --vkui--color_icon_contrast--active: #D7D8DB !important;
+    --vkui--color_icon_contrast_themed: #000000 !important;
+    --vkui--color_icon_contrast_themed--hover: #0A0A0A !important;
+    --vkui--color_icon_contrast_themed--active: #141414 !important;
+    --vkui--color_icon_contrast_secondary: #f2f3f5 !important;
+    --vkui--color_icon_contrast_secondary--hover: #F3F3F5 !important;
+    --vkui--color_icon_contrast_secondary--active: #F3F4F6 !important;
+    --vkui--color_icon_positive: #4bb34b !important;
+    --vkui--color_icon_positive--hover: #52B652 !important;
+    --vkui--color_icon_positive--active: #59B959 !important;
+    --vkui--color_icon_warning: #EDB055 !important;
+    --vkui--color_icon_warning--hover: #EEB35C !important;
+    --vkui--color_icon_warning--active: #EEB663 !important;
+    --vkui--color_icon_negative: #ff5c5c !important;
+    --vkui--color_icon_negative--hover: #FF6363 !important;
+    --vkui--color_icon_negative--active: #FF6969 !important;
+    --vkui--color_stroke_accent: #529ef4 !important;
+    --vkui--color_stroke_accent--hover: #59A2F4 !important;
+    --vkui--color_stroke_accent--active: #60A6F5 !important;
+    --vkui--color_stroke_accent_themed: #FFFFFF !important;
+    --vkui--color_stroke_accent_themed--hover: #EBEDF0 !important;
+    --vkui--color_stroke_accent_themed--active: #D7D8DB !important;
+    --vkui--color_separator_primary: #363738 !important;
+    --vkui--color_separator_primary--hover: #3E3F40 !important;
+    --vkui--color_separator_primary--active: #464748 !important;
+    --vkui--color_separator_primary2x: #444546 !important;
+    --vkui--color_separator_primary2x--hover: #4B4C4D !important;
+    --vkui--color_separator_primary2x--active: #535455 !important;
+    --vkui--color_separator_primary3x: #505253 !important;
+    --vkui--color_separator_primary3x--hover: #57595A !important;
+    --vkui--color_separator_primary3x--active: #5E6061 !important;
+    --vkui--color_separator_primary_alpha: rgba(255, 255, 255, 0.12) !important;
+    --vkui--color_separator_primary_alpha--hover: rgba(255, 255, 255, 0.16) !important;
+    --vkui--color_separator_primary_alpha--active: rgba(255, 255, 255, 0.2) !important;
+    --vkui--color_separator_secondary: #141415 !important;
+    --vkui--color_separator_secondary--hover: #1D1D1E !important;
+    --vkui--color_separator_secondary--active: #272728 !important;
+    --vkui--color_stroke_positive: #4bb34b !important;
+    --vkui--color_stroke_positive--hover: #52B652 !important;
+    --vkui--color_stroke_positive--active: #59B959 !important;
+    --vkui--color_stroke_negative: #ff5c5c !important;
+    --vkui--color_stroke_negative--hover: #FF6363 !important;
+    --vkui--color_stroke_negative--active: #FF6969 !important;
+    --vkui--color_stroke_contrast: #FFFFFF !important;
+    --vkui--color_stroke_contrast--hover: #EBEDF0 !important;
+    --vkui--color_stroke_contrast--active: #D7D8DB !important;
+    --vkui--color_stroke_primary: #E1E3E6 !important;
+    --vkui--color_stroke_primary--hover: #E2E4E7 !important;
+    --vkui--color_stroke_primary--active: #E3E5E8 !important;
+    --vkui--color_image_border_alpha: rgba(255, 255, 255, 0.08) !important;
+    --vkui--color_image_border_alpha--hover: rgba(255, 255, 255, 0.12) !important;
+    --vkui--color_image_border_alpha--active: rgba(255, 255, 255, 0.16) !important;
+    --vkui--color_field_border_alpha: rgba(255, 255, 255, 0.12) !important;
+    --vkui--color_field_border_alpha--hover: rgba(255, 255, 255, 0.16) !important;
+    --vkui--color_field_border_alpha--active: rgba(255, 255, 255, 0.2) !important;
+    --vkui--color_accent_blue: #71aaeb !important;
+    --vkui--color_accent_blue--hover: #77ADEC !important;
+    --vkui--color_accent_blue--active: #7CB1ED !important;
+    --vkui--color_accent_gray: #a3adb8 !important;
+    --vkui--color_accent_gray--hover: #A7B0BB !important;
+    --vkui--color_accent_gray--active: #AAB4BE !important;
+    --vkui--color_accent_red: #ff3347 !important;
+    --vkui--color_accent_red--hover: #FF3B4E !important;
+    --vkui--color_accent_red--active: #FF4356 !important;
+    --vkui--color_accent_orange_fire: #f05c44 !important;
+    --vkui--color_accent_orange_fire--hover: #F1634B !important;
+    --vkui--color_accent_orange_fire--active: #F16953 !important;
+    --vkui--color_accent_orange: #ffa000 !important;
+    --vkui--color_accent_orange--hover: #FFA40A !important;
+    --vkui--color_accent_orange--active: #FFA814 !important;
+    --vkui--color_accent_orange_peach: #FFC062 !important;
+    --vkui--color_accent_orange_peach--hover: #FFC368 !important;
+    --vkui--color_accent_orange_peach--active: #FFC56F !important;
+    --vkui--color_accent_lime: #AFF70D !important;
+    --vkui--color_accent_lime--hover: #B2F717 !important;
+    --vkui--color_accent_lime--active: #B5F820 !important;
+    --vkui--color_accent_green: #4bb34b !important;
+    --vkui--color_accent_green--hover: #52B652 !important;
+    --vkui--color_accent_green--active: #59B959 !important;
+    --vkui--color_accent_cyan: #13FFD0 !important;
+    --vkui--color_accent_cyan--hover: #1CFFD2 !important;
+    --vkui--color_accent_cyan--active: #26FFD4 !important;
+    --vkui--color_accent_azure: #0077FF !important;
+    --vkui--color_accent_azure--hover: #0A7CFF !important;
+    --vkui--color_accent_azure--active: #1482FF !important;
+    --vkui--color_accent_purple: #9985ff !important;
+    --vkui--color_accent_purple--hover: #9D8AFF !important;
+    --vkui--color_accent_purple--active: #A18FFF !important;
+    --vkui--color_accent_violet: #a94fff !important;
+    --vkui--color_accent_violet--hover: #AC56FF !important;
+    --vkui--color_accent_violet--active: #B05DFF !important;
+    --vkui--color_accent_raspberry_pink: #f060c0 !important;
+    --vkui--color_accent_raspberry_pink--hover: #F166C3 !important;
+    --vkui--color_accent_raspberry_pink--active: #F16DC5 !important;
+    --vkui--color_accent_pink: #F45FFF !important;
+    --vkui--color_accent_pink--hover: #F465FF !important;
+    --vkui--color_accent_pink--active: #F56CFF !important;
+    --vkui--color_accent_secondary: #3f8ae0 !important;
+    --vkui--color_accent_secondary--hover: #478FE1 !important;
+    --vkui--color_accent_secondary--active: #4E93E2 !important;
+    --vkui--color_overlay_primary: rgba(0, 0, 0, 0.40) !important;
+    --vkui--color_overlay_primary--hover: rgba(0, 0, 0, 0.44) !important;
+    --vkui--color_overlay_primary--active: rgba(0, 0, 0, 0.48) !important;
+    --vkui--color_overlay_secondary: rgba(0, 0, 0, 0.27) !important;
+    --vkui--color_overlay_secondary--hover: rgba(0, 0, 0, 0.31) !important;
+    --vkui--color_overlay_secondary--active: rgba(0, 0, 0, 0.35) !important;
+    --vkui--color_avatar_overlay: rgba(0, 0, 0, 0.60) !important;
+    --vkui--color_avatar_overlay--hover: rgba(0, 0, 0, 0.64) !important;
+    --vkui--color_avatar_overlay--active: rgba(0, 0, 0, 0.68) !important;
+    --vkui--color_avatar_overlay_inverse_alpha: rgba(255, 255, 255, 0.85) !important;
+    --vkui--color_avatar_overlay_inverse_alpha--hover: rgba(255, 255, 255, 0.89) !important;
+    --vkui--color_avatar_overlay_inverse_alpha--active: rgba(255, 255, 255, 0.93) !important;
+    --vkui--color_action_sheet_text: #71aaeb !important;
+    --vkui--color_action_sheet_text--hover: #77ADEC !important;
+    --vkui--color_action_sheet_text--active: #7CB1ED !important;
+    --vkui--color_image_placeholder: #2a2b2c !important;
+    --vkui--color_image_placeholder--hover: #333334 !important;
+    --vkui--color_image_placeholder--active: #3B3C3D !important;
+    --vkui--color_image_placeholder_alpha: rgba(241, 247, 255, 0.08) !important;
+    --vkui--color_image_placeholder_alpha--hover: rgba(241, 247, 255, 0.12) !important;
+    --vkui--color_image_placeholder_alpha--active: rgba(241, 247, 255, 0.16) !important;
+    --vkui--color_skeleton_from: #232324 !important;
+    --vkui--color_skeleton_from--hover: #2C2C2D !important;
+    --vkui--color_skeleton_from--active: #353536 !important;
+    --vkui--color_skeleton_to: #2c2d2e !important;
+    --vkui--color_skeleton_to--hover: #343536 !important;
+    --vkui--color_skeleton_to--active: #3D3E3F !important;
+    --vkui--color_button_text: #FFFFFF !important;
+    --vkui--color_button_text--hover: #EBEDF0 !important;
+    --vkui--color_button_text--active: #D7D8DB !important;
+    --vkui--color_button_icon: #FFFFFF !important;
+    --vkui--color_button_icon--hover: #EBEDF0 !important;
+    --vkui--color_button_icon--active: #D7D8DB !important;
+    --vkui--color_button_stroke: #FFFFFF !important;
+    --vkui--color_button_stroke--hover: #EBEDF0 !important;
+    --vkui--color_button_stroke--active: #D7D8DB !important;
+    --vkui--color_write_bar_icon: #76787a !important;
+    --vkui--color_write_bar_icon--hover: #7B7D7F !important;
+    --vkui--color_write_bar_icon--active: #818385 !important;
+    --vkui--color_write_bar_input_background: #2c2d2e !important;
+    --vkui--color_write_bar_input_background--hover: #343536 !important;
+    --vkui--color_write_bar_input_background--active: #3D3E3F !important;
+    --vkui--color_write_bar_input_border: #2c2d2e !important;
+    --vkui--color_write_bar_input_border--hover: #343536 !important;
+    --vkui--color_write_bar_input_border--active: #3D3E3F !important;
+    --vkui--color_write_bar_input_border_alpha: rgba(255, 255, 255, 0.8) !important;
+    --vkui--color_write_bar_input_border_alpha--hover: rgba(255, 255, 255, 0.84) !important;
+    --vkui--color_write_bar_input_border_alpha--active: rgba(255, 255, 255, 0.88) !important;
+    --vkui--color_track_background: #454647 !important;
+    --vkui--color_track_background--hover: #4C4D4E !important;
+    --vkui--color_track_background--active: #545556 !important;
+    --vkui--color_track_buffer: #405772 !important;
+    --vkui--color_track_buffer--hover: #485E78 !important;
+    --vkui--color_track_buffer--active: #4F647D !important;
+    --vkui--color_search_field_background: #363738 !important;
+    --vkui--color_search_field_background--hover: #3E3F40 !important;
+    --vkui--color_search_field_background--active: #464748 !important;
+    --vkui--color_panel_header_icon: #71aaeb !important;
+    --vkui--color_panel_header_icon--hover: #77ADEC !important;
+    --vkui--color_panel_header_icon--active: #7CB1ED !important;
+    --vkui--color_segmented_control: #626364 !important;
+    --vkui--color_segmented_control--hover: #68696A !important;
+    --vkui--color_segmented_control--active: #6F6F70 !important;
+    --vkui--color_tabbar_text_inactive: #76787a !important;
+    --vkui--color_tabbar_text_inactive--hover: #7B7D7F !important;
+    --vkui--color_tabbar_text_inactive--active: #818385 !important;
+    --vkui--color_transparent: transparent !important;
+    --vkui--color_transparent--hover: rgba(255, 255, 255, 0.04) !important;
+    --vkui--color_transparent--active: rgba(255, 255, 255, 0.08) !important;
+
+    /* Локальные переменные VK Рекламы (скелетоны, подложки, границы) */
+    --base-color: #25272b !important;
+    --highlight-color: #30333a !important;
+    --overlay-grey: #202226 !important;
+    --card-disabled: #202226 !important;
+    --gray_A40: #222428 !important;
+    --gray_A40_alpha70: rgba(34, 36, 40, 0.7) !important;
+    --gray_20: #1e2024 !important;
+    --grey-light: #2a2c31 !important;
+    --grey-lighter: #232529 !important;
+    --grey-border: #363738 !important;
+    --secondary-background: rgba(255, 255, 255, 0.08) !important;
+    --light_blue_40: #1d2c3d !important;
+    --light_blue_80: #213447 !important;
+    --light_blue_100: #263b52 !important;
+  }
+
+  html,
+  body,
+  #root {
+    background-color: #141517 !important;
+    color: #e1e3e6 !important;
+  }
+
+  /* Шапка, меню, панели, вкладки, Баланс, модалки и обёртки разделов */
+  :root:root body header,
+  :root:root body aside,
+  :root:root body nav,
+  :root:root body [class*="header.module_header__"],
+  :root:root body [class*="module_sidebar"],
+  :root:root body [class*="module_rightSidebar__"],
+  :root:root body [class*="module_filter__"],
+  :root:root body [class*="module_panel__"],
+  :root:root body [class*="module_card__"],
+  :root:root body .vkuiCard,
+  :root:root body [class*="BudgetHeaderWidget.module_wrapper__"],
+  :root:root body [class*="LoadingWidget.module_wrapper__"],
+  :root:root body [class*="ModalSidebarPage.module_container__"],
+  :root:root body [class*="ModalManagerPage.module_footer__"],
+  :root:root body [class*="PreloadLayout.module_header__"],
+  :root:root body [class*="PreloadLayout.module_footer__"],
+  :root:root body [class*="GroupMenuCell.module_content__"],
+  :root:root body [class*="HelpMenu.module_content__"],
+  :root:root body [class*="Header.module_wrapper__"],
+  :root:root body [class*="MonitoringOnboardingModal.module_root__"],
+  :root:root body [class*="WarningBanner.module_modeCloud__"] .vkuiBanner__in,
+  :root:root body [class*="layout.module_simpleContent__"],
+  :root:root body [class*="TopNotifications.module_container__"],
+  :root:root body [class*="Accordion.module_item__"],
+  :root:root body [class*="SearchSelecterGroup.module_content__"],
+  :root:root body [class*="AudienceSelectModal.module_search__"],
+  :root:root body [class*="BrandLiftSurveys.module_wrapper__"],
+  :root:root body [class*="BusinessCards.module_wrapper__"],
+  :root:root body [class*="LeadForms.module_wrapper__"],
+  :root:root body [class*="Surveys.module_wrapper__"],
+  :root:root body [class*="YClientsTable.module_wrapper__"],
+  :root:root body [class*="Control.module_footer__"],
+  :root:root body [class*="SimpleAdEntityRecommendationCard.module_root__"],
+  :root:root body [class*="ProlongationAdEntityRecommendation.module_prolongation__"],
+  :root:root body [class*="TextGenerationModal.module_layout__"],
+  :root:root body [class*="mobileMenu.module_menu__"],
+  :root:root body [class*="mobileMenu.module_menuOpen__"] {
+    background: #19191a !important;
+    background-color: #19191a !important;
+    color: #e1e3e6 !important;
+    border-color: #363738 !important;
+  }
+
+  /* Экраны и шторки загрузки (убираем белые вспышки при переключении вкладок) */
+  :root:root body [class*="Loading.module_overlay_filled__"],
+  :root:root body [class*="PredictionV3.module_loadingOverlay__"] {
+    background: #19191a !important;
+    background-color: #19191a !important;
+  }
+
+  :root:root body [class*="Loading.module_overlay__"]:not([class*="Loading.module_overlay_filled__"]),
+  :root:root body [class*="PredictionWidget.module_loaderOverlay__"] {
+    background: rgba(20, 21, 23, 0.65) !important;
+    background-color: rgba(20, 21, 23, 0.65) !important;
+  }
+
+  /* Градиенты прокрутки по краям таблиц/лент */
+  :root:root body [class*="Overlay.module_leftOverlay__"] {
+    background: linear-gradient(90deg, #19191a 0%, rgba(25, 25, 26, 0) 100%) !important;
+  }
+
+  :root:root body [class*="Overlay.module_rightOverlay__"] {
+    background: linear-gradient(270deg, #19191a 0%, rgba(25, 25, 26, 0) 100%) !important;
+  }
+
+  /* Таблицы (BaseTable) и их наведение */
+  :root:root body .BaseTable,
+  :root:root body .BaseTable__table,
+  :root:root body .BaseTable__row,
+  :root:root body .BaseTable__footer,
+  :root:root body .BaseTable__empty-layer {
+    background-color: #19191a !important;
+    color: #e1e3e6 !important;
+  }
+
+  :root:root body .BaseTable__table-main .BaseTable__header,
+  :root:root body .BaseTable__header-row {
+    background-color: #202226 !important;
+  }
+
+  :root:root body .BaseTable__row:hover,
+  :root:root body .BaseTable__row--hovered,
+  :root:root body .BaseTable__header-cell--sortable:hover {
+    background-color: #25272b !important;
+  }
+
+  /* Неоплаченная строка в Балансе */
+  :root:root body [class*="Budget.module_notPaidRow__"],
+  :root:root body [class*="Budget.module_notPaidRow__"] > .BaseTable__row-cell {
+    background-color: #352b18 !important;
+  }
+
+  /* Календарь выбора дат (react-date-range) */
+  :root:root body .rdrCalendarWrapper,
+  :root:root body .rdrDefinedRangesWrapper,
+  :root:root body .rdrStaticRange,
+  :root:root body .rdrDateDisplayItem,
+  :root:root body [class*="RangeDatePicker.module_dateDisplayWrapper__"] {
+    background-color: #1e2024 !important;
+    color: #e1e3e6 !important;
+    border-color: #363738 !important;
+  }
+
+  :root:root body .rdrDateDisplayWrapper,
+  :root:root body .rdrNextPrevButton,
+  :root:root body .rdrDayDisabled {
+    background-color: #25272b !important;
+    color: #9aa0a6 !important;
+  }
+
+  :root:root body .rdrNextPrevButton:hover,
+  :root:root body .rdrStaticRange:hover .rdrStaticRangeLabel,
+  :root:root body .rdrStaticRange:focus .rdrStaticRangeLabel {
+    background-color: #30333a !important;
+    color: #e1e3e6 !important;
+  }
+
+  :root:root body .rdrDayNumber span {
+    color: #e1e3e6 !important;
+  }
+
+  :root:root body .rdrDayPassive .rdrDayNumber span,
+  :root:root body .rdrDayDisabled .rdrDayNumber span {
+    color: #636870 !important;
+  }
+
+  /* Спокойная тёмная подсветка при наведении (интересы, чипсы, опции, кнопки) */
+  :root:root body [class*="module_header__"]:not([class*="header.module_header__"]):hover,
+  :root:root body [class*="InterestsSubSection.module_smallHeader__"]:hover,
+  :root:root body [class*="ChipToggleOption.module_item__"]:hover,
+  :root:root body [class*="Option.module_item__"]:hover,
+  :root:root body [class*="AudiogenTextEditor.module_controlsButton__"]:hover,
+  :root:root body [class*="RequisitesModal.module_navigationStepActive__"] {
+    background-color: #2a2c31 !important;
+  }
+
+  /* Текст и логотип только в верхней шапке (header.module_header__) */
+  :root:root body [class*="header.module_header__"] a,
+  :root:root body [class*="header.module_header__"] span,
+  :root:root body [class*="header.module_header__"] svg {
+    color: #e1e3e6 !important;
+  }
+
+  :root:root body [class*="header.module_header__"] svg path[fill="black"],
+  :root:root body [class*="header.module_header__"] svg path[fill="#000"],
+  :root:root body [class*="header.module_header__"] svg path[fill="#000000"],
+  :root:root body [class*="header.module_header__"] svg path[fill="#19191a"],
+  :root:root body [class*="header.module_header__"] svg path[fill="#19191A"],
+  :root:root body [class*="header.module_header__"] svg path[fill="#1a1a1a"],
+  :root:root body [class*="header.module_header__"] svg path[fill="#1A1A1A"],
+  :root:root body [class*="header.module_header__"] svg path[fill="#222"],
+  :root:root body [class*="header.module_header__"] svg path[fill="#222222"],
+  :root:root body [class*="header.module_header__"] svg path[fill="#2c2d2e"],
+  :root:root body [class*="header.module_header__"] svg path[fill="#2C2D2E"],
+  :root:root body [class*="header.module_header__"] svg path[fill="#333"],
+  :root:root body [class*="header.module_header__"] svg path[fill="#333333"],
+  :root:root body [class*="header.module_header__"] svg path[fill="currentColor"] {
+    fill: #e1e3e6 !important;
+  }
+
+  /* Тёмные SVG-иконки соцсетей и навигации на тёмном фоне */
+  :root:root body [class*="UsefulArticlesWidget.module_marketingSocialLink__"] svg,
+  :root:root body [class*="UsefulArticlesWidget.module_marketingSocialLink__"] svg path,
+  :root:root body [class*="nameNavLink.module_item__"] svg,
+  :root:root body [class*="nameNavLink.module_item__"] svg path {
+    color: #c8ccd2 !important;
+    fill: #c8ccd2 !important;
+  }
+
+  /* Выпадающие списки, меню кабинетов, селекты чипсов и поповеры */
+  :root:root body .vkuiPopper,
+  :root:root body .vkuiPopover,
+  :root:root body .vkuiActionSheet,
+  :root:root body .lf-popover-content,
+  :root:root body [role="menu"],
+  :root:root body [role="listbox"],
+  :root:root body [class*="module_accountsDropdown__"],
+  :root:root body [class*="ChipsSelect.module_customWrapper__"],
+  :root:root body [class*="Popover"][class*="content"],
+  :root:root body [class*="Dropdown"][class*="menu"] {
+    background-color: #222428 !important;
+    color: #e1e3e6 !important;
+    border-color: #363738 !important;
+  }
+
+  /* Невыбранные клетки в сетке расписания показов */
+  :root:root body [class*="Cell.module_cell__"][class*="Row.module_cell__"] {
+    background-color: #26282d !important;
+    border-color: #363738 !important;
+  }
+
+  /* Карточки превью объявлений (все форматы) */
+  :root:root body [class*="Default.module_container__"],
+  :root:root body [class*="Preview.module_card__"],
+  :root:root body [class*="PreviewNative.module_container__"],
+  :root:root body [class*="SimplePreview.module_container__"],
+  :root:root body [class*="VkPostPreview.module_container__"],
+  :root:root body [class*="VkVideoContentPreview.module_container__"],
+  :root:root body [class*="PreviewAudio.module_container__"],
+  :root:root body [class*="PreviewInBanner.module_container__"],
+  :root:root body [class*="CollagePreview.module_container__"] {
+    background-color: #222428 !important;
+    color: #e1e3e6 !important;
+  }
+
+  :root:root body [class*="Default.module_container__"] *,
+  :root:root body [class*="PreviewNative.module_container__"] *,
+  :root:root body [class*="VkPostPreview.module_container__"] * {
+    color: #e1e3e6 !important;
+  }
+
+  /* Плашка автора в Креативной студии */
+  :root:root body [class*="CreativeCard.module_author__"] {
+    background-color: rgba(20, 21, 23, 0.75) !important;
+    color: #ffffff !important;
+  }
+
+  /* Кнопка «Подробнее >» в превью объявления */
+  :root:root body [class*="Footer.module_button__"][class*="Footer.module_filled__"] {
+    background-color: #2d81e0 !important;
+    color: #ffffff !important;
+  }
+
+  :root:root body [class*="Footer.module_button__"][class*="Footer.module_filled__"] * {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+  }
+
+  :root:root body [class*="Header.module_name__"] {
+    color: #e1e3e6 !important;
+  }
+
+  /* Вторичные кнопки-иконки, кнопки модалок и баннеров формы */
+  :root:root body [class*="InputIconButton.module_button__"],
+  :root:root body [class*="TextRole.module_autogenOpenerButton__"],
+  :root:root body [class*="InterestsModal.module_button__"],
+  :root:root body [class*="ChipsSelectModal.module_button__"],
+  :root:root body [class*="UsersAndSegmentsGroupsModal.module_button__"],
+  :root:root body [class*="BudgetSlider.module_inputMark__"],
+  :root:root body [class*="ArrowButton.module_arrowButton__"],
+  :root:root body [class*="CarouselPreview.module_carouselSlideButton__"],
+  :root:root body [class*="PreviewFullscreen.module_button__"],
+  :root:root body [class*="formBanner.module_button__"] {
+    background-color: #282b30 !important;
+    color: #e1e3e6 !important;
+    border-color: #3a3d44 !important;
+  }
+
+  /* Синие основные кнопки (Создать, Сохранить, Опубликовать) */
+  :root:root body .vkuiButton--mode-primary.vkuiButton--appearance-accent {
+    background-color: #2d81e0 !important;
+    color: #ffffff !important;
+  }
+
+  :root:root body .vkuiButton--mode-primary.vkuiButton--appearance-accent:hover {
+    background-color: #3a8ce8 !important;
+  }
+
+  /* Тёмный текст на тёмном фоне в таблице и строке «Итого» */
+  :root:root body .BaseTable__header-cell,
+  :root:root body .BaseTable__header-cell * {
+    color: #b8bec5 !important;
+  }
+
+  :root:root body .BaseTable__footer,
+  :root:root body .BaseTable__footer *,
+  :root:root body [class*="module_footerCell__"],
+  :root:root body [class*="module_footerCell__"] *,
+  :root:root body [class*="CurrencyInfo.module_wrapper__"],
+  :root:root body [class*="CurrencyInfo.module_wrapper__"] * {
+    color: #e1e3e6 !important;
+  }
+
+  /* Белые заглушки-скелетоны во время подгрузки строк таблицы */
+  :root:root body .react-loading-skeleton,
+  :root:root body [class*="skeleton"],
+  :root:root body [class*="Skeleton"] {
+    --base-color: #25272b !important;
+    --highlight-color: #32353c !important;
+    background-color: #25272b !important;
+  }
+}
