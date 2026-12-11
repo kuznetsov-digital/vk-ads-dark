@@ -4,6 +4,8 @@
 
 [![Установить в Stylus](https://img.shields.io/badge/Установить%20в-Stylus-116b59?style=for-the-badge)](https://raw.githubusercontent.com/kuznetsov-digital/vk-ads-dark/main/vk-ads-dark.user.css)
 
+![Тёмная тема для VK Рекламы](./preview.png)
+
 ## Как установить
 
 1. Поставить расширение Stylus для [Chrome, Яндекс Браузера и Edge](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne) или [Firefox](https://addons.mozilla.org/firefox/addon/styl-us/).
