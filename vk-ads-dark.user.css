@@ -4,7 +4,7 @@
 @homepageURL    https://github.com/kuznetsov-digital/vk-ads-dark
 @supportURL     https://github.com/kuznetsov-digital/vk-ads-dark/issues
 @updateURL      https://raw.githubusercontent.com/kuznetsov-digital/vk-ads-dark/main/vk-ads-dark.user.css
-@version        1.0.0
+@version        1.0.1
 @description    Тёмная тема для рекламного кабинета VK Реклама (ads.vk.ru, ads.vk.com) на официальных токенах VKUI Dark. Dark theme for VK Ads cabinet.
 @author         kuznetsov-digital
 @license        MIT
@@ -424,6 +424,12 @@
   :root:root body [class*="SimpleAdEntityRecommendationCard.module_root__"],
   :root:root body [class*="ProlongationAdEntityRecommendation.module_prolongation__"],
   :root:root body [class*="TextGenerationModal.module_layout__"],
+  :root:root body [class*="MassEdit.module_layout__"],
+  :root:root body [class*="KeyPhrasesPopup.module_popup__"],
+  :root:root body [class*="DuplicatesModal.module_buttons__"],
+  :root:root body [class*="SearchInput.module_loading__"],
+  :root:root body [class*="PreviewHtml5.module_section__"],
+  :root:root body [class*="BrandingPremiumBanner.module_section__"],
   :root:root body [class*="mobileMenu.module_menu__"],
   :root:root body [class*="mobileMenu.module_menuOpen__"] {
     background: #19191a !important;
@@ -567,11 +573,36 @@
   :root:root body [role="listbox"],
   :root:root body [class*="module_accountsDropdown__"],
   :root:root body [class*="ChipsSelect.module_customWrapper__"],
+  :root:root body [class*="Tooltip.module_tooltipContainer__"],
   :root:root body [class*="Popover"][class*="content"],
   :root:root body [class*="Dropdown"][class*="menu"] {
     background-color: #222428 !important;
     color: #e1e3e6 !important;
     border-color: #363738 !important;
+  }
+
+  /* Виджет статусов на Обзоре и редактируемое название кампании */
+  :root:root body [class*="AdPlansStatusesWidget.module_statusRow__"],
+  :root:root body [class*="EditableTitle.module_container__"] {
+    background-color: #25272b !important;
+    color: #e1e3e6 !important;
+  }
+
+  /* Кнопки-сегменты и кнопки-оверлеи */
+  :root:root body [class*="SegmentButton.module_button__"] {
+    background-color: #222428 !important;
+    color: #b8bec5 !important;
+  }
+
+  :root:root body [class*="SegmentButton.module_checkedButton__"] {
+    background-color: #32363e !important;
+    color: #ffffff !important;
+  }
+
+  :root:root body .vkuiButton--mode-primary.vkuiButton--appearance-overlay {
+    background-color: #282b30 !important;
+    color: #e1e3e6 !important;
+    border-color: #3a3d44 !important;
   }
 
   /* Невыбранные клетки в сетке расписания показов */
@@ -589,15 +620,28 @@
   :root:root body [class*="VkVideoContentPreview.module_container__"],
   :root:root body [class*="PreviewAudio.module_container__"],
   :root:root body [class*="PreviewInBanner.module_container__"],
-  :root:root body [class*="CollagePreview.module_container__"] {
+  :root:root body [class*="CollagePreview.module_container__"],
+  :root:root body [class*="BannerPreview.module_container__"],
+  :root:root body [class*="shopablePreview.module_container__"],
+  :root:root body [class*="DzenPostPreview.module_container__"],
+  :root:root body [class*="DzenVideoPreview.module_container__"],
+  :root:root body [class*="OdklPostPreviewTemplate.module_container__"],
+  :root:root body [class*="MediaContainer.module_imageContainer__"] {
     background-color: #222428 !important;
     color: #e1e3e6 !important;
   }
 
   :root:root body [class*="Default.module_container__"] *,
+  :root:root body [class*="SimplePreview.module_container__"] *,
+  :root:root body [class*="SimplePreview.module_title__"],
+  :root:root body [class*="SimplePreview.module_text__"],
   :root:root body [class*="PreviewNative.module_container__"] *,
   :root:root body [class*="VkPostPreview.module_container__"] * {
     color: #e1e3e6 !important;
+  }
+
+  :root:root body [class*="PreviewInStream.module_disclaimer__"] {
+    color: #b8bec5 !important;
   }
 
   /* Плашка автора в Креативной студии */
@@ -607,11 +651,13 @@
   }
 
   /* Кнопка «Подробнее >» в превью объявления */
+  :root:root body [class*="Footer.module_button__"],
   :root:root body [class*="Footer.module_button__"][class*="Footer.module_filled__"] {
     background-color: #2d81e0 !important;
     color: #ffffff !important;
   }
 
+  :root:root body [class*="Footer.module_button__"] *,
   :root:root body [class*="Footer.module_button__"][class*="Footer.module_filled__"] * {
     color: #ffffff !important;
     fill: #ffffff !important;
@@ -627,10 +673,15 @@
   :root:root body [class*="InterestsModal.module_button__"],
   :root:root body [class*="ChipsSelectModal.module_button__"],
   :root:root body [class*="UsersAndSegmentsGroupsModal.module_button__"],
+  :root:root body [class*="AppsAndGroupsModal.module_button__"],
+  :root:root body [class*="KeyPhrasesModal.module_button__"],
   :root:root body [class*="BudgetSlider.module_inputMark__"],
   :root:root body [class*="ArrowButton.module_arrowButton__"],
   :root:root body [class*="CarouselPreview.module_carouselSlideButton__"],
   :root:root body [class*="PreviewFullscreen.module_button__"],
+  :root:root body [class*="PreviewInBanner.module_button__"],
+  :root:root body [class*="PreviewCard.module_button__"],
+  :root:root body [class*="USPGeneration.module_expandButton__"],
   :root:root body [class*="formBanner.module_button__"] {
     background-color: #282b30 !important;
     color: #e1e3e6 !important;
